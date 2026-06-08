@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f8fb;
+  --foreground: #0f0f1a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

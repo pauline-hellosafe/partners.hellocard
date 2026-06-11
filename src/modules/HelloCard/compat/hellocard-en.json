@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "title": "HelloCard — Analyse your bank card's travel guarantees",
+    "description": "Check for free whether your bank card offers enough protection on your trips. Guarantee analysis, identified gaps and recommended complementary insurance."
+  },
+  "general": {
+    "appTitle": "HelloCard",
+    "appSubtitle": "by HelloSafe",
+    "trustBadgeText": "Data sourced from official terms & conditions",
+    "scoreSuffix": "/10",
+    "pricePerYearLabel": "/year",
+    "guaranteesLabel": "guarantees",
+    "ourVerdictLabel": "Our Verdict",
+    "expertBio": "Author of HelloSafe's card insurance reviews",
+    "drawerValidate": "Validate",
+    "byLabel": "by"
+  },
+  "tabs": {
+    "travelInsurance": {
+      "label": "Travel Insurance",
+      "icon": "plane",
+      "enabled": true
+    },
+    "carRental": {
+      "label": "Car Rental",
+      "icon": "car",
+      "enabled": true
+    },
+    "winterSports": {
+      "label": "Winter Sports",
+      "icon": "mountain",
+      "enabled": true
+    },
+    "protection": {
+      "label": "Protection",
+      "icon": "shield",
+      "enabled": true
+    }
+  },
+  "hero": {
+    "titleBefore": "What does the insurance on my",
+    "titleAfter": "card actually cover?"
+  },
+  "sectionLabels": {
+    "breadcrumbSection": "Credit Card Insurance",
+    "heroBadge": "Guarantee analysis",
+    "expertReviewTitle": "Our opinion on {cardName} {tabLabel}",
+    "gapsTitle": "Gaps to fix",
+    "wellCoveredTitle": "Well covered",
+    "guaranteeDetailsTitle": "Guarantee",
+    "faqTag": "FAQ",
+    "faqTitle": "What people ask about the {cardName}",
+    "faqSubtitleTemplate": "{cardName} {bankName} — Insurance & Assistance",
+    "pointsOfVigilanceTitle": "Points of vigilance",
+    "coveredReasonsTitle": "What's covered",
+    "notCoveredReasonsTitle": "What's not covered",
+    "reviewSectionTag": "Expert review",
+    "authorFunction": "Author of HelloSafe's card insurance reviews",
+    "assistanceSectionTag": "Emergency · Card assistance line",
+    "assistanceSectionTitle": "Who do you call if something happens abroad?",
+    "usersReviewsSectionTag": "Cardholder reviews",
+    "usersReviewsSectionTitle": "What cardholders say about their claims experience",
+    "usersReviewsRatingCaption": "Average rating · based on {count} cardholder reviews",
+    "usersReviewsWhatWorkedTitle": "What works on travel",
+    "usersReviewsWhatDidntTitle": "Where travel breaks down",
+    "featuresSectionTitleDefault": "What does {bankName} {cardName} {tabLabel} actually cover?"
+  },
+  "guaranteeSections": {
+    "beforeDeparture": "Before departure",
+    "duringTrip": "During the trip",
+    "medical": "On-site — Medical & Emergencies",
+    "carRentalCoverage": "Rental coverage",
+    "onThePiste": "On the slopes",
+    "protectionCoverage": "Protection"
+  },
+  "features": {
+    "cancelTrip": "Trip cancellation",
+    "earlyReturn": "Lost luggage / theft",
+    "stayInterruption": "Trip interruption",
+    "suitcaseInsurance": "Baggage delay",
+    "transportDelay": "Transport delay",
+    "hospitalFeesAbroad": "Medical fees abroad",
+    "rapatriationAssistance": "Medical repatriation",
+    "privateRc": "Personal liability",
+    "damageInsurance": "Vehicle damage",
+    "carTheft": "Vehicle theft",
+    "primaryOrSecondary": "Primary / Secondary CDW",
+    "liabilityCovered": "Liability covered",
+    "cdwDeclineRequired": "CDW decline required",
+    "noPersonalInsuranceRequired": "No personal insurance required",
+    "domesticTripCovered": "Domestic trip covered",
+    "extendedWarranty": "Extended warranty",
+    "cellPhoneProtection": "Cell phone protection",
+    "mountainRescue": "Mountain rescue",
+    "skiMedicalFees": "Ski medical fees",
+    "personalSkiEquipement": "Personal ski equipment",
+    "rentedSkiEquipement": "Rented ski equipment",
+    "skiPackageRefund": "Ski pass refund",
+    "skiRc": "Ski liability",
+    "goodsProtection": "Goods protection",
+    "paymentMethod": "Payment method",
+    "missedConnection": "Missed connection",
+    "baggageLoss": "Baggage loss",
+    "hotelTheftProtection": "Hotel theft protection",
+    "roadsideAssistance": "Roadside assistance",
+    "rentalPersonalEffects": "Rental personal effects",
+    "rentalPersonalAccident": "Rental personal accident",
+    "priceProtection": "Price protection",
+    "returnProtection": "Return protection",
+    "eventTicketProtection": "Event ticket protection",
+    "rideshareProtection": "Rideshare protection",
+    "identityTheft": "Identity theft",
+    "skiEquipment": "Ski equipment",
+    "skiLessonCancellation": "Ski lesson cancellation",
+    "pisteClosure": "Piste closure"
+  },
+  "guaranteeLabels": {
+    "ceilingLabel": "Limit · Cap",
+    "statusLabel": "Status",
+    "actualCostsLabel": "Actual costs",
+    "recommendedLabel": "Recommended",
+    "excellentLabel": "Excellent coverage",
+    "franchiseLabel": "Deductible",
+    "noFranchiseLabel": "No deductible",
+    "declarationDelayLabel": "Declaration deadline",
+    "conditionsLabel": "Conditions",
+    "exclusionsLabel": "Exclusions",
+    "qualityLegendLabel": "Quality, not just caps"
+  },
+  "statusLabels": {
+    "covered": "Covered",
+    "insufficient": "Misleading",
+    "notCovered": "Not covered",
+    "positive": "Positive",
+    "negative": "Negative"
+  },
+  "coverageQuality": {
+    "excellent": "Good coverage",
+    "correct": "Adequate coverage",
+    "partial": "Partial coverage",
+    "insufficient": "Insufficient coverage"
+  },
+  "expertLabel": "Expert review",
+  "tabCtas": {
+    "travelInsurance": {
+      "ctaText": "Compare travel insurance",
+      "ctaLink": "",
+      "sidebar": {
+        "overline": "Travel insurance that picks up exactly where your card stops.",
+        "title": "Cover what your card leaves out",
+        "priceText": "€1",
+        "priceSubtext": "/day",
+        "priceCaption": "30-second quote",
+        "ctaText": "Complete your card coverage",
+        "ctaLink": "",
+        "yourCardHeader": "YOUR CARD",
+        "helloSafeHeader": "WITH HELLOSAFE",
+        "comparisonRows": [],
+        "ctaCaption": "No commitment · Compare 15+ insurers"
+      }
+    },
+    "carRental": {
+      "ctaText": "Compare rental insurance",
+      "ctaLink": "",
+      "sidebar": {
+        "overline": "COMPLEMENTARY RENTAL INSURANCE",
+        "title": "Covers what your card misses",
+        "priceText": "€1",
+        "priceSubtext": "/day",
+        "priceCaption": "",
+        "ctaText": "Get my price",
+        "ctaLink": "",
+        "yourCardHeader": "YOUR CARD",
+        "helloSafeHeader": "COVERS WHAT YOUR CARD MISSES",
+        "comparisonRows": [],
+        "ctaCaption": "HelloSafe may earn a commission."
+      }
+    },
+    "winterSports": {
+      "ctaText": "Compare winter sports insurance",
+      "ctaLink": "",
+      "sidebar": {
+        "overline": "COMPLEMENTARY WINTER SPORTS INSURANCE",
+        "title": "Covers what your card misses",
+        "priceText": "€1",
+        "priceSubtext": "/day",
+        "priceCaption": "",
+        "ctaText": "Get my price",
+        "ctaLink": "",
+        "yourCardHeader": "YOUR CARD",
+        "helloSafeHeader": "WITH HELLOSAFE",
+        "comparisonRows": []
+      }
+    },
+    "protection": {
+      "ctaText": "Compare protections",
+      "ctaLink": "",
+      "sidebar": {
+        "overline": "COMPLEMENTARY PROTECTION",
+        "title": "Covers what your card misses",
+        "priceText": "€1",
+        "priceSubtext": "/month",
+        "priceCaption": "",
+        "ctaText": "Get my price",
+        "ctaLink": "",
+        "yourCardHeader": "YOUR CARD",
+        "helloSafeHeader": "COVERS WHAT YOUR CARD MISSES",
+        "comparisonRows": [],
+        "ctaCaption": "HelloSafe may earn a commission."
+      }
+    }
+  },
+  "footerActions": {
+    "sourceLabel": "Source",
+    "viewPdfText": "View all guarantees and assistance (PDF)",
+    "leaveReviewText": "Leave a review",
+    "leaveReviewLink": ""
+  }
+}

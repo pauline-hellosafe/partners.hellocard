@@ -31,7 +31,7 @@ const WIDGETS: { value: WidgetType; icon: string; title: string; description: st
     value: 'bin_lookup',
     icon: '🔍',
     title: 'BIN Lookup',
-    description: 'User enters card number — instant coverage check and gap display at checkout.',
+    description: 'User enters card number: instant coverage check and gap display at checkout.',
     tag: 'For booking funnels',
   },
   {
@@ -86,7 +86,7 @@ export default function OnboardingPage() {
 
       <div className="w-full max-w-2xl">
 
-        {/* Step 1 — Category */}
+        {/* Step 1: Category */}
         {step === 1 && (
           <div>
             <div className="text-center mb-8">
@@ -118,7 +118,7 @@ export default function OnboardingPage() {
           </div>
         )}
 
-        {/* Step 2 — Widget type */}
+        {/* Step 2: Widget type */}
         {step === 2 && (
           <div>
             <div className="text-center mb-8">
@@ -167,7 +167,7 @@ export default function OnboardingPage() {
           </div>
         )}
 
-        {/* Step 3 — Configure */}
+        {/* Step 3: Configure */}
         {step === 3 && widgetType && (
           <div>
             <div className="text-center mb-8">
@@ -176,7 +176,7 @@ export default function OnboardingPage() {
             </div>
             <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
               <p className="text-sm text-gray-500 text-center py-8">
-                Widget configurator for <strong>{widgetType}</strong> — coming in next step
+                Widget configurator for <strong>{widgetType}</strong>: coming in next step
               </p>
             </div>
             <div className="mt-6 flex justify-between">

@@ -137,8 +137,7 @@ async function searchCardByBin(bin: string): Promise<Record<string, unknown>[]> 
   try {
     const params = new URLSearchParams()
     params.set('where[and][0][bins.bin][equals]', bin)
-    params.set('where[and][1][bankCountry][equals]', 'US')
-    params.set('where[and][2][visibility][equals]', 'public')
+    params.set('where[and][1][visibility][equals]', 'public')
     params.set('depth', '1')
     params.set('limit', '3')
     CANDIDATE_FIELDS.forEach((f) => params.set(`select[${f}]`, 'true'))
@@ -166,13 +165,12 @@ async function searchCardsByBankAndBrand(
     const normalizedBanks = normalizeBankName(bankName)
     const normalizedNetworks = normalizeNetwork(brand || scheme)
 
-    // Try exact brand match first (bank + network + US only)
+    // Try exact brand match first (bank + network)
     for (const bankVariant of normalizedBanks) {
       for (const networkVariant of normalizedNetworks) {
         const params = new URLSearchParams()
         params.set('where[and][0][network][equals]', networkVariant)
-        params.set('where[and][1][bankCountry][equals]', 'US')
-        params.set('where[and][2][visibility][equals]', 'public')
+        params.set('where[and][1][visibility][equals]', 'public')
         params.set('depth', '1')
         params.set('limit', '5')
         params.set('sort', '-score')
@@ -198,10 +196,9 @@ async function searchCardsByBankAndBrand(
       }
     }
 
-    // Fallback: search by bank across all networks, US only
+    // Fallback: search all public cards, filter by bank name in JS
     const params = new URLSearchParams()
-    params.set('where[and][0][bankCountry][equals]', 'US')
-    params.set('where[and][1][visibility][equals]', 'public')
+    params.set('where[visibility][equals]', 'public')
     params.set('depth', '1')
     params.set('limit', '10')
     params.set('sort', '-score')

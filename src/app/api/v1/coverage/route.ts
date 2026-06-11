@@ -90,10 +90,10 @@ async function fetchCardBySlug(slug: string): Promise<Record<string, unknown> | 
 // Normalize binlist network → matches Payload network values
 function normalizeNetwork(scheme: string): string[] {
   const s = scheme.toLowerCase()
-  if (s === 'visa') return ['Visa', 'Visa Signature', 'Visa Infinite', 'Visa Platinum', 'Visa Classic']
-  if (s === 'mastercard') return ['Mastercard', 'Mastercard World', 'World Elite Mastercard', 'Mastercard Platinum']
-  if (s === 'amex' || s === 'american express') return ['American Express']
-  if (s === 'discover') return ['Discover']
+  if (s.includes('visa')) return ['Visa', 'Visa Signature', 'Visa Infinite', 'Visa Platinum', 'Visa Classic']
+  if (s.includes('mastercard') || s.includes('world elite')) return ['Mastercard', 'Mastercard World', 'World Elite Mastercard', 'Mastercard Platinum']
+  if (s.includes('amex') || s.includes('american express')) return ['American Express']
+  if (s.includes('discover')) return ['Discover']
   return [scheme]
 }
 
